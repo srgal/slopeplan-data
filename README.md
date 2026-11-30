@@ -15,6 +15,7 @@ as required by the Open Database License (ODbL) 1.0, §4.6. It is updated with e
 | `saalbach/` | Saalbach Hinterglemm — the Skicircus (Saalbach · Hinterglemm · Leogang · Fieberbrunn); downloadable in the app as a resort pack | osd-2026.11.24 | 697 / 77 |
 | `cervinia/` | Breuil-Cervinia — the Matterhorn Ski Paradise (Cervinia · Valtournenche · Zermatt; IT + CH); downloadable in the app as a resort pack | osd-2026.11.27 | 553 / 58 |
 | `kitzbuehel/` | Kitzbühel — KitzSki (Kitzbühel · Kirchberg · Jochberg · Pass Thurn); downloadable in the app as a resort pack | osd-2026.11.30 | 486 / 59 |
+| `tignes/` | Tignes – Val d'Isère (Tignes Le Lac · Val Claret · Les Brévières · Val d'Isère · La Daille · Le Fornet); downloadable in the app as a resort pack | osd-2026.11.30 | 604 / 79 |
 
 | File | What it is |
 |---|---|
