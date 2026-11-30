@@ -17,6 +17,8 @@ as required by the Open Database License (ODbL) 1.0, §4.6. It is updated with e
 | `kitzbuehel/` | Kitzbühel — KitzSki (Kitzbühel · Kirchberg · Jochberg · Pass Thurn); downloadable in the app as a resort pack | osd-2026.11.30 | 486 / 59 |
 | `tignes/` | Tignes – Val d'Isère (Tignes Le Lac · Val Claret · Les Brévières · Val d'Isère · La Daille · Le Fornet); downloadable in the app as a resort pack | osd-2026.11.30 | 604 / 79 |
 | `evasion/` | Évasion Mont-Blanc — Megève · Saint-Gervais · Combloux · La Giettaz (the connected part); downloadable in the app as a resort pack | osd-2026.11.30 | 591 / 76 |
+| `zell/` | Zell am See — Schmittenhöhe (Zell am See · Schüttdorf · Schmitten); downloadable in the app as a resort pack | osd-2026.11.30 | 210 / 27 |
+| `les-arcs/` | Les Arcs — Arc 1600 · 1800 · 2000 · Bourg-Saint-Maurice · Villaroger · Peisey-Vallandry (Paradiski, without La Plagne); downloadable in the app as a resort pack | osd-2026.11.30 | 793 / 59 |
 
 | File | What it is |
 |---|---|
