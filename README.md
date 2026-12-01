@@ -19,6 +19,8 @@ as required by the Open Database License (ODbL) 1.0, §4.6. It is updated with e
 | `evasion/` | Évasion Mont-Blanc — Megève · Saint-Gervais · Combloux · La Giettaz (the connected part); downloadable in the app as a resort pack | osd-2026.11.30 | 591 / 76 |
 | `zell/` | Zell am See — Schmittenhöhe (Zell am See · Schüttdorf · Schmitten); downloadable in the app as a resort pack | osd-2026.11.30 | 210 / 27 |
 | `les-arcs/` | Les Arcs — Arc 1600 · 1800 · 2000 · Bourg-Saint-Maurice · Villaroger · Peisey-Vallandry (Paradiski, without La Plagne); downloadable in the app as a resort pack | osd-2026.11.30 | 793 / 59 |
+| `alpe-dhuez/` | Alpe d'Huez Grand Domaine — Alpe d'Huez · Huez · Vaujany · Oz-en-Oisans · Villard-Reculas · Auris; downloadable in the app as a resort pack | osd-2026.11.30 | 637 / 71 |
+| `avoriaz/` | Avoriaz — Avoriaz · Morzine · Les Prodains · Ardent · Les Lindarets (the connected part of Les Portes du Soleil); downloadable in the app as a resort pack | osd-2026.11.30 | 340 / 38 |
 
 | File | What it is |
 |---|---|
