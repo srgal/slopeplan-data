@@ -23,6 +23,7 @@ as required by the Open Database License (ODbL) 1.0, §4.6. It is updated with e
 | `avoriaz/` | Avoriaz — Avoriaz · Morzine · Les Prodains · Ardent · Les Lindarets (the connected part of Les Portes du Soleil); downloadable in the app as a resort pack | osd-2026.11.30 | 340 / 38 |
 | `soelden/` | Sölden (Ötztal) — Sölden · Hochsölden; the Rettenbach and Tiefenbach glaciers are not part of it (no published ride-down from the glaciers to the villages); downloadable in the app as a resort pack | osd-2026.12.01 | 389 / 33 |
 | `tonale/` | Passo Tonale — Pontedilegno-Tonale (Passo Tonale · Ponte di Legno · Temù · Sozzine, with the Presena glacier); downloadable in the app as a resort pack | osd-2026.12.06 | 201 / 27 |
+| `grandvalira/` | Grandvalira, Andorra (Soldeu · El Tarter · Grau Roig · Pas de la Casa · Canillo · Encamp); downloadable in the app as a resort pack | osd-2026.12.22 | 512 / 73 |
 
 | File | What it is |
 |---|---|
