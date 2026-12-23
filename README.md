@@ -10,7 +10,7 @@ as required by the Open Database License (ODbL) 1.0, §4.6. It is updated with e
 | `ischgl/` | Silvretta Arena Ischgl / Samnaun | osd-2026.11.10 | 485 / 45 |
 | `sella-ronda/` | Sella Ronda — the connected area of Val Gardena, Seiser Alm, Alta Badia, Arabba, Marmolada and Val di Fassa (Dolomiti Superski); downloadable in the app as a resort pack | osd-2026.11.11 | 1189 / 177 |
 | `st-anton/` | St. Anton am Arlberg — the connected Ski Arlberg area (St. Anton · St. Christoph · Stuben · Zürs · Lech · Warth-Schröcken); downloadable in the app as a resort pack | osd-2026.11.13 | 1017 / 84 |
-| `val-thorens/` | Val Thorens – Orelle (Les 3 Vallées); downloadable in the app as a resort pack | osd-2026.11.22 | 450 / 31 |
+| `val-thorens/` | Les 3 Vallées (Val Thorens · Orelle · Les Menuires · Saint-Martin-de-Belleville · Méribel · Courchevel · La Tania · Brides-les-Bains); downloadable in the app as a resort pack | osd-2026.12.22 | 1832 / 157 |
 | `la-plagne/` | La Plagne and Champagny (Paradiski); downloadable in the app as a resort pack | osd-2026.11.22 | 578 / 70 |
 | `saalbach/` | Saalbach Hinterglemm — the Skicircus (Saalbach · Hinterglemm · Leogang · Fieberbrunn); downloadable in the app as a resort pack | osd-2026.11.24 | 697 / 77 |
 | `cervinia/` | Breuil-Cervinia — the Matterhorn Ski Paradise (Cervinia · Valtournenche · Zermatt; IT + CH); downloadable in the app as a resort pack | osd-2026.11.27 | 553 / 58 |
@@ -26,6 +26,7 @@ as required by the Open Database License (ODbL) 1.0, §4.6. It is updated with e
 | `grandvalira/` | Grandvalira, Andorra (Soldeu · El Tarter · Grau Roig · Pas de la Casa · Canillo · Encamp); downloadable in the app as a resort pack | osd-2026.12.22 | 512 / 73 |
 | `campiglio/` | Madonna di Campiglio — Campiglio · Pinzolo · Folgarida · Marilleva · Daolasa; downloadable in the app as a resort pack | osd-2026.12.22 | 393 / 59 |
 | `skiwelt/` | SkiWelt Wilder Kaiser – Brixental (Söll · Scheffau · Ellmau · Going · Brixen · Westendorf · Hopfgarten · Itter); downloadable in the app as a resort pack | osd-2026.12.23 | 825 / 74 |
+| `kronplatz/` | Kronplatz – Plan de Corones (Reischach · St. Vigil · Olang · Percha · Piculin); downloadable in the app as a resort pack | osd-2026.12.23 | 271 / 28 |
 
 | File | What it is |
 |---|---|
