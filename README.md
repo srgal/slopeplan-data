@@ -25,6 +25,7 @@ as required by the Open Database License (ODbL) 1.0, §4.6. It is updated with e
 | `tonale/` | Passo Tonale — Pontedilegno-Tonale (Passo Tonale · Ponte di Legno · Temù · Sozzine, with the Presena glacier); downloadable in the app as a resort pack | osd-2026.12.06 | 201 / 27 |
 | `grandvalira/` | Grandvalira, Andorra (Soldeu · El Tarter · Grau Roig · Pas de la Casa · Canillo · Encamp); downloadable in the app as a resort pack | osd-2026.12.22 | 512 / 73 |
 | `campiglio/` | Madonna di Campiglio — Campiglio · Pinzolo · Folgarida · Marilleva · Daolasa; downloadable in the app as a resort pack | osd-2026.12.22 | 393 / 59 |
+| `skiwelt/` | SkiWelt Wilder Kaiser – Brixental (Söll · Scheffau · Ellmau · Going · Brixen · Westendorf · Hopfgarten · Itter); downloadable in the app as a resort pack | osd-2026.12.23 | 825 / 74 |
 
 | File | What it is |
 |---|---|
