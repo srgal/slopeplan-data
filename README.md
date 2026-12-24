@@ -27,6 +27,7 @@ as required by the Open Database License (ODbL) 1.0, §4.6. It is updated with e
 | `campiglio/` | Madonna di Campiglio — Campiglio · Pinzolo · Folgarida · Marilleva · Daolasa; downloadable in the app as a resort pack | osd-2026.12.22 | 393 / 59 |
 | `skiwelt/` | SkiWelt Wilder Kaiser – Brixental (Söll · Scheffau · Ellmau · Going · Brixen · Westendorf · Hopfgarten · Itter); downloadable in the app as a resort pack | osd-2026.12.23 | 825 / 74 |
 | `kronplatz/` | Kronplatz – Plan de Corones (Reischach · St. Vigil · Olang · Percha · Piculin); downloadable in the app as a resort pack | osd-2026.12.23 | 271 / 28 |
+| `serfaus/` | Serfaus-Fiss-Ladis (Serfaus · Fiss · Ladis); downloadable in the app as a resort pack | osd-2026.12.23 | 513 / 43 |
 
 | File | What it is |
 |---|---|
