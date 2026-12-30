@@ -28,6 +28,7 @@ as required by the Open Database License (ODbL) 1.0, §4.6. It is updated with e
 | `skiwelt/` | SkiWelt Wilder Kaiser – Brixental (Söll · Scheffau · Ellmau · Going · Brixen · Westendorf · Hopfgarten · Itter); downloadable in the app as a resort pack | osd-2026.12.23 | 825 / 74 |
 | `kronplatz/` | Kronplatz – Plan de Corones (Reischach · St. Vigil · Olang · Percha · Piculin); downloadable in the app as a resort pack | osd-2026.12.23 | 271 / 28 |
 | `serfaus/` | Serfaus-Fiss-Ladis (Serfaus · Fiss · Ladis); downloadable in the app as a resort pack | osd-2026.12.23 | 513 / 43 |
+| `serre-chevalier/` | Serre Chevalier (Briançon · Chantemerle · Villeneuve · Le Monêtier); downloadable in the app as a resort pack | osd-2026.12.30 | 497 / 56 |
 
 | File | What it is |
 |---|---|
