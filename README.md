@@ -20,7 +20,7 @@ as required by the Open Database License (ODbL) 1.0, §4.6. It is updated with e
 | `zell/` | Zell am See — Schmittenhöhe (Zell am See · Schüttdorf · Schmitten); downloadable in the app as a resort pack | osd-2026.11.30 | 210 / 27 |
 | `les-arcs/` | Les Arcs — Arc 1600 · 1800 · 2000 · Bourg-Saint-Maurice · Villaroger · Peisey-Vallandry (Paradiski, without La Plagne); downloadable in the app as a resort pack | osd-2026.11.30 | 793 / 59 |
 | `alpe-dhuez/` | Alpe d'Huez Grand Domaine — Alpe d'Huez · Huez · Vaujany · Oz-en-Oisans · Villard-Reculas · Auris; downloadable in the app as a resort pack | osd-2026.11.30 | 637 / 71 |
-| `avoriaz/` | Avoriaz — Avoriaz · Morzine · Les Prodains · Ardent · Les Lindarets (the connected part of Les Portes du Soleil); downloadable in the app as a resort pack | osd-2026.11.30 | 340 / 38 |
+| `avoriaz/` | Les Portes du Soleil (Avoriaz · Morzine · Les Gets · Châtel · Morgins · Champéry · Les Crosets · Torgon; FR + CH); downloadable in the app as a resort pack | osd-2026.12.31 | 1307 / 161 |
 | `soelden/` | Sölden (Ötztal) — Sölden · Hochsölden; the Rettenbach and Tiefenbach glaciers are not part of it (no published ride-down from the glaciers to the villages); downloadable in the app as a resort pack | osd-2026.12.01 | 389 / 33 |
 | `tonale/` | Passo Tonale — Pontedilegno-Tonale (Passo Tonale · Ponte di Legno · Temù · Sozzine, with the Presena glacier); downloadable in the app as a resort pack | osd-2026.12.06 | 201 / 27 |
 | `grandvalira/` | Grandvalira, Andorra (Soldeu · El Tarter · Grau Roig · Pas de la Casa · Canillo · Encamp); downloadable in the app as a resort pack | osd-2026.12.22 | 512 / 73 |
